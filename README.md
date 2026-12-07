@@ -6,7 +6,11 @@
 
 \*\*Student:\*\* Gubarenko Kostiantyn Ivanovych
 
+
+
 \*\*Group:\*\* KN-23-1
+
+
 
 \*\*Variant:\*\* 4
 
@@ -20,19 +24,19 @@
 
 |---|---|
 
-| Lab 01 | Pending |
+| \[Lab 01](Lab\_01/) | Pending |
 
-| Lab 02 | Pending |
+| \[Lab 02](Lab\_02/) | Pending |
 
-| Lab 03 | Pending |
+| \[Lab 03](Lab\_03/) | Pending |
 
-| Lab 04 - Regression and Interpolation | In progress |
+| \[Lab 04 - Regression and Interpolation](Lab\_04/) | Completed |
 
-| Lab 05 | Pending |
+| \[Lab 05](Lab\_05/) | Pending |
 
-| Lab 06 | Pending |
+| \[Lab 06](Lab\_06/) | Pending |
 
-| Lab 07 | Pending |
+| \[Lab 07](Lab\_07/) | Pending |
 
 
 
@@ -48,7 +52,7 @@ Python 3.12
 
 
 
-pip install -r requirements.txt
+`pip install -r requirements.txt`
 
 
 
