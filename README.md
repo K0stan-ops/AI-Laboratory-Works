@@ -32,7 +32,7 @@
 
 | \[Lab 04 - Regression and Interpolation](Lab\_04/) | Completed |
 
-| \[Lab 05](Lab\_05/) | Pending |
+| \[Lab 05](Lab\_05/) | Completed |
 
 | \[Lab 06](Lab\_06/) | Pending |
 
