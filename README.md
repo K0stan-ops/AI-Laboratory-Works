@@ -38,6 +38,7 @@
 
 | \[Lab 07](Lab\_07/) | Completed |
 
+| [Lab 08 - TensorFlow](Lab_08/) | Completed |
 
 
 \## Environment
