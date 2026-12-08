@@ -36,7 +36,7 @@
 
 | \[Lab 06](Lab\_06/) | Completed |
 
-| \[Lab 07](Lab\_07/) | Pending |
+| \[Lab 07](Lab\_07/) | Completed |
 
 
 

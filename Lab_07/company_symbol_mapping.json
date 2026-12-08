@@ -1,0 +1,22 @@
+{
+    "AAPL": "Apple",
+    "MSFT": "Microsoft",
+    "IBM": "IBM",
+    "INTC": "Intel",
+    "AMD": "AMD",
+    "NVDA": "NVIDIA",
+    "AMZN": "Amazon",
+    "WMT": "Walmart",
+    "COST": "Costco",
+    "KO": "Coca-Cola",
+    "PEP": "PepsiCo",
+    "MCD": "McDonald's",
+    "JPM": "JPMorgan Chase",
+    "BAC": "Bank of America",
+    "GS": "Goldman Sachs",
+    "XOM": "Exxon Mobil",
+    "CVX": "Chevron",
+    "COP": "ConocoPhillips",
+    "F": "Ford",
+    "TM": "Toyota"
+}
